@@ -266,3 +266,10 @@ Episode 32 of History of the World, from Year 1 to 2026.
 Episode 33 of History of the World, from Year 1 to 2026.
 #history #geography #vietnamwar #fallofsaigon #1975 #coldwar #shorts
 *(Planlagt i Metricool 03.12.2026 kl. 10:00, YouTube + Instagram Reels)*
+
+## #34 – Year 1991
+**Tittel:** History of the World Ep 34
+**Beskrivelse:** Year 1991 – The Soviet Union falls; the Gulf War. Soviet tanks roll into Afghanistan, Saddam Hussein invades Iran and eight years of trenches and poison gas follow, Gorbachev brings glasnost and perestroika, reactor four explodes at Chernobyl and the fallout reaches Norway, the Soviets leave Afghanistan and Solidarity wins in Poland, the Berlin Wall falls, Iraq seizes Kuwait and Germany is reunited, Desert Storm frees Kuwait in 100 hours, the August coup collapses in three days, and on Christmas Day 1991 fifteen countries take the Soviet Union's place.
+Episode 34 of History of the World, from Year 1 to 2026.
+#history #geography #coldwar #sovietunion #1991 #gulfwar #shorts
+*(Planlagt i Metricool 05.12.2026 kl. 10:00, YouTube + Instagram Reels)*

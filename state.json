@@ -1,9 +1,9 @@
 {
-  "next_episode": 34,
-  "previous_year": 1975,
-  "previous_year_module": "world_data_1975",
-  "previous_base_map": "hd_1975.png",
-  "next_publish_date": "2026-12-05",
+  "next_episode": 35,
+  "previous_year": 1991,
+  "previous_year_module": "world_data_1991",
+  "previous_base_map": "hd_1991.png",
+  "next_publish_date": "2026-12-07",
   "publish_time": "10:00",
   "timezone": "Europe/Oslo",
   "metricool_blog_id": "7508489",
@@ -319,6 +319,13 @@
       "video": "videos/ep33_year1975.mp4",
       "publish": "2026-12-03 10:00",
       "metricool_post_id": 445092850
+    },
+    {
+      "ep": 34,
+      "year": 1991,
+      "video": "videos/ep34_year1991.mp4",
+      "publish": "2026-12-05 10:00",
+      "metricool_post_id": 446048674
     }
   ],
   "next_publish_time": "10:00",
@@ -434,5 +441,5 @@
     }
   ],
   "clips_paused": "Clips 14,15,16,18 set to DRAFT in Metricool (free plan limit). Do not make or schedule clips while on the free plan.",
-  "note_next_slot": "Ep 33 is December's 2nd post (3.12 10:00). Next episode on 5.12 at 10:00 (every other day on the free plan)."
+  "note_next_slot": "Ep 34 is December's 3rd post (5.12 10:00). Next episode on 7.12 at 10:00 (every other day on the free plan)."
 }
