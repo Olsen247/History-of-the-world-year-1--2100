@@ -212,9 +212,20 @@ def icon_spice(size=140):
     for k in range(3): d.line([(n*.26, n*(.55 + k*.08)), (n*.74, n*(.55 + k*.08))], fill=(170, 135, 85, 255), width=n // 160)
     return _finish(im, size)
 
+def icon_radiation(size=140):   # radiation trefoil: nuclear accident (Chernobyl 1986)
+    im, n = _canvas(size); d = ImageDraw.Draw(im)
+    cx, cy, R = n * .5, n * .5, n * .42
+    d.ellipse([cx - R, cy - R, cx + R, cy + R], fill=(250, 210, 40, 255), outline=(30, 28, 24, 255), width=int(n * .03))
+    for k in range(3):
+        a0 = -90 + k * 120 - 30
+        d.pieslice([cx - R * .82, cy - R * .82, cx + R * .82, cy + R * .82], a0, a0 + 60, fill=(30, 28, 24, 255))
+    d.ellipse([cx - R * .30, cy - R * .30, cx + R * .30, cy + R * .30], fill=(250, 210, 40, 255))
+    d.ellipse([cx - R * .17, cy - R * .17, cx + R * .17, cy + R * .17], fill=(30, 28, 24, 255))
+    return _finish(im, size)
+
 ICONS = dict(snow=icon_snow, gold=icon_gold, scroll=icon_scroll, temple=icon_temple, wheel=icon_wheel, ship=icon_ship, camel=icon_camel,
              people=icon_people, nopeople=lambda size=130: icon_people(size, True), laurel=icon_laurel, swords=icon_swords,
-             bird=icon_bird, pyramid=icon_pyramid, fire=icon_fire, rat=icon_rat, spice=icon_spice)
+             bird=icon_bird, pyramid=icon_pyramid, fire=icon_fire, rat=icon_rat, radiation=icon_radiation, spice=icon_spice)
 
 def _horse(d, n, x0, y0, sc, coat=(110, 72, 44, 255)):
     """Side-view horse facing right; (x0, y0) = top-left of a 1.0 x 0.8 box scaled by sc*n."""

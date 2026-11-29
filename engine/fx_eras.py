@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 S = 3
 FOOT2 = ("landsknecht", "swede", "hussar", "qizilbash", "visayan", "samurai", "strelets", "maori", "dutch", "longbow", "janissary", "conquistador", "inca", "musketeer", "line", "napoleonic", "rifleman", "ww1", "bannerman", "mughal", "sepoy", "minuteman", "carolean", "grenadier", "sansculotte", "haitian", "redcoat", "landwehr", "insurgente", "patriot", "pickelhaube", "ethiopian", "bersagliere", "boxer",
-         "boer", "tommy", "revolucionario", "newarmy", "serb1912", "bulgar1912", "evzone", "montenegrin", "ottoman1912", "dorobant", "anzac", "stormtrooper", "doughboy", "brodie", "arabrevolt", "redarmy", "polish1920", "blackshirt", "kemalist", "wehrmacht", "ija", "nra", "carlist", "miliciano", "finn", "redarmy41", "dak", "gi", "tommy44", "vietminh", "para", "fln", "barbudo", "unblue", "usmc65", "redguard", "nva", "vietcong", "khmerrouge", "gi69")
+         "boer", "tommy", "revolucionario", "newarmy", "serb1912", "bulgar1912", "evzone", "montenegrin", "ottoman1912", "dorobant", "anzac", "stormtrooper", "doughboy", "brodie", "arabrevolt", "redarmy", "polish1920", "blackshirt", "kemalist", "wehrmacht", "ija", "nra", "carlist", "miliciano", "finn", "redarmy41", "dak", "gi", "tommy44", "vietminh", "para", "fln", "barbudo", "unblue", "usmc65", "redguard", "nva", "vietcong", "khmerrouge", "gi69", "afghantsy", "mujahid", "iraqi80", "iranian80", "gi91")
 
 def ship_for_year(y):
     if y is None or y < 1400: return "classic"
@@ -114,6 +114,9 @@ def soldier(col, size=40, kind="line"):
     c = col + (255,); dk = tuple(int(v * .5) for v in col) + (255,); ox = n * .25
     skin = {"maori": (165, 112, 78, 255), "inca": (170, 115, 80, 255), "janissary": (205, 160, 120, 255), "visayan": (160, 110, 72, 255), "qizilbash": (215, 172, 132, 255), "haitian": (112, 74, 50, 255), "ethiopian": (110, 75, 52, 255), "boxer": (222, 184, 142, 255)}.get(kind, (226, 186, 150, 255))
     trousers = {"redcoat": (230, 228, 220, 255), "patriot": (235, 232, 222, 255), "insurgente": (235, 228, 210, 255), "line": (235, 230, 215, 255), "napoleonic": (235, 232, 222, 255), "haitian": (235, 232, 222, 255), "sansculotte": (235, 232, 222, 255), "ww1": (95, 100, 80, 255), "ethiopian": (240, 236, 226, 255), "boxer": (40, 40, 50, 255), "revolucionario": (240, 236, 226, 255), "tommy": (180, 160, 110, 255), "anzac": (160, 140, 95, 255), "boer": (90, 75, 55, 255), "evzone": (240, 238, 232, 255), "ottoman1912": (150, 135, 95, 255), "serb1912": (100, 105, 85, 255), "montenegrin": (30, 40, 80, 255), "stormtrooper": (100, 105, 95, 255), "doughboy": (120, 110, 75, 255), "brodie": (150, 130, 90, 255), "arabrevolt": (235, 230, 215, 255), "redarmy": (110, 105, 80, 255), "polish1920": (115, 120, 95, 255), "blackshirt": (60, 60, 64, 255), "kemalist": (140, 125, 90, 255), "wehrmacht": (105, 108, 98, 255), "ija": (150, 135, 85, 255), "nra": (95, 105, 120, 255), "carlist": (150, 130, 90, 255), "miliciano": (50, 70, 120, 255), "finn": (238, 240, 244, 255), "redarmy41": (120, 112, 80, 255), "dak": (200, 180, 130, 255), "kpa": (125, 115, 75, 255), "pva": (120, 118, 80, 255), "vietminh": (100, 108, 72, 255), "para": (105, 110, 75, 255), "fln": (125, 115, 85, 255), "barbudo": (85, 95, 62, 255), "unblue": (110, 115, 82, 255), "usmc65": (85, 100, 70, 255), "redguard": (100, 115, 70, 255), "nva": (95, 112, 70, 255), "vietcong": (28, 28, 32, 255), "khmerrouge": (24, 24, 28, 255), "gi69": (80, 95, 62, 255)}.get(kind, (45, 38, 32, 255))
+    trousers = {"afghantsy": (180, 165, 120, 255), "mujahid": (150, 140, 120, 255), "iraqi80": (95, 100, 70, 255), "iranian80": (90, 100, 70, 255), "gi91": (200, 180, 140, 255)}.get(kind, trousers)
+    if kind == "mujahid": skin = (205, 160, 120, 255)
+    if kind in ("iraqi80", "iranian80"): skin = (210, 168, 130, 255)
     metal = (185, 188, 196, 255); wood = (110, 72, 40, 255); blk = (25, 22, 20, 255)
     # legs + body
     d.line([(ox + n * .42, n * .96), (ox + n * .36, n * 1.46)], fill=trousers, width=n // 9)
@@ -162,6 +165,11 @@ def soldier(col, size=40, kind="line"):
     if kind == "vietcong": coat = (32, 32, 36, 255)
     if kind == "khmerrouge": coat = (28, 28, 32, 255)
     if kind == "gi69": coat = (84, 100, 66, 255)
+    if kind == "afghantsy": coat = (185, 170, 125, 255)
+    if kind == "mujahid": coat = (165, 155, 135, 255)
+    if kind == "iraqi80": coat = (100, 108, 75, 255)
+    if kind == "iranian80": coat = (95, 108, 72, 255)
+    if kind == "gi91": coat = (205, 185, 145, 255)
     if kind == "serb1912": coat = (110, 115, 90, 255)
     if kind == "evzone": coat = (40, 60, 130, 255)
     if kind == "montenegrin": coat = (40, 60, 120, 255)
@@ -655,6 +663,39 @@ def soldier(col, size=40, kind="line"):
         d.rectangle([ox + n * .34, n * .50, ox + n * .42, n * .58], fill=(220, 40, 40, 255))
         d.line([(ox + n * .62, n * .55), (ox + n * .74, n * .30)], fill=hc, width=max(2, n // 14))
         d.rectangle([ox + n * .70, n * .18, ox + n * .82, n * .30], fill=(215, 35, 35, 255), outline=(150, 20, 20, 255))
+    elif kind == "afghantsy":    # Soviet soldier in Afghanistan 1979-89: sand-khaki "panama" bush hat, khaki "afghanka" uniform, AK-74
+        hc = (175, 160, 115, 255)
+        d.ellipse([ox + n * .27, n * .13, ox + n * .73, n * .22], fill=hc)
+        d.chord([ox + n * .35, n * .02, ox + n * .65, n * .26], 180, 360, fill=hc)
+        d.ellipse([ox + n * .47, n * .08, ox + n * .53, n * .13], fill=(210, 40, 40, 255))
+        d.rectangle([ox + n * .34, n * .70, ox + n * .66, n * .76], fill=(90, 75, 50, 255))
+        musket(y0=.06)
+    elif kind == "mujahid":      # Afghan mujahid 1980s: round flat wool pakol cap, dark beard, loose grey-brown shalwar kameez, waistcoat, rifle
+        hc = (175, 160, 135, 255)
+        d.rounded_rectangle([ox + n * .35, n * .04, ox + n * .65, n * .20], radius=n * .06, fill=hc, outline=(140, 125, 100, 255))
+        d.chord([ox + n * .38, n * .24, ox + n * .62, n * .46], 0, 180, fill=(40, 32, 26, 255))
+        d.rectangle([ox + n * .36, n * .44, ox + n * .64, n * .70], fill=(80, 70, 60, 255))
+        musket(y0=.06)
+    elif kind == "iraqi80":      # Iraqi soldier 1980s: olive steel helmet, olive uniform, AK-47
+        hc = (90, 95, 65, 255)
+        d.chord([ox + n * .30, n * .01, ox + n * .70, n * .36], 180, 360, fill=hc)
+        d.rectangle([ox + n * .29, n * .17, ox + n * .71, n * .21], fill=(75, 80, 55, 255))
+        d.rectangle([ox + n * .34, n * .70, ox + n * .66, n * .76], fill=(60, 55, 40, 255))
+        musket(y0=.06)
+    elif kind == "iranian80":    # Iranian soldier 1980s: soft olive field cap, olive fatigues, G3 rifle
+        hc = (85, 98, 62, 255)
+        d.chord([ox + n * .34, n * .04, ox + n * .66, n * .26], 180, 360, fill=hc)
+        d.polygon([(ox + n * .56, n * .14), (ox + n * .72, n * .18), (ox + n * .58, n * .20)], fill=(70, 80, 50, 255))
+        d.chord([ox + n * .38, n * .26, ox + n * .62, n * .44], 0, 180, fill=(40, 32, 26, 255))
+        d.rectangle([ox + n * .34, n * .70, ox + n * .66, n * .76], fill=(60, 55, 40, 255))
+        musket(y0=.06)
+    elif kind == "gi91":         # US soldier 1991 (Desert Storm): tan PASGT helmet with desert cover, "chocolate chip" desert uniform, M16
+        hc = (205, 185, 140, 255)
+        d.chord([ox + n * .28, n * .00, ox + n * .72, n * .37], 180, 360, fill=hc)
+        d.rectangle([ox + n * .27, n * .17, ox + n * .73, n * .22], fill=(185, 165, 120, 255))
+        for k in range(5): d.ellipse([ox + n * (.37 + k * .06), n * (.52 + (k % 2) * .1), ox + n * (.41 + k * .06), n * (.56 + (k % 2) * .1)], fill=(120, 95, 70, 255))
+        d.rectangle([ox + n * .34, n * .70, ox + n * .66, n * .76], fill=(150, 130, 95, 255))
+        musket(y0=.06)
     elif kind == "unblue":       # UN peacekeeper 1960: sky-blue helmet, khaki uniform, rifle
         hc = (90, 160, 230, 255)
         d.chord([ox + n * .30, n * .01, ox + n * .70, n * .36], 180, 360, fill=hc, outline=(60, 120, 190, 255))

@@ -144,6 +144,10 @@ def face(spec, size=300):
     if hs == "bald":    # bald crown, hair only at the sides (Lenin, Ludendorff)
         for sx in (-1, 1):
             d.polygon([(cx + sx*n*.205, top + n*.12), (cx + sx*n*.17, top + n*.10), (cx + sx*n*.17, top + n*.24), (cx + sx*n*.205, top + n*.26)], fill=hair)
+    if spec.get("mark"):   # birthmark on the forehead/scalp (Gorbachev)
+        mc = spec["mark"] + (255,)
+        d.polygon([(cx - n*.02, top + n*.03), (cx + n*.07, top + n*.02), (cx + n*.11, top + n*.06), (cx + n*.08, top + n*.10),
+                   (cx + n*.03, top + n*.085), (cx - n*.01, top + n*.11), (cx - n*.05, top + n*.07)], fill=mc)
     # eyes
     ey = n * 0.43
     look = spec.get("look", 0)
@@ -688,6 +692,13 @@ P = {
  "kissinger": dict(hair="curly", hair_col=(70, 62, 55), beard="none", glasses=True, robe=(45, 45, 55), lapels=(60, 60, 72), tie=(40, 40, 60), skin=(236, 200, 176), nose=1.3, eye=(60, 60, 60), bg=(60, 90, 160)),
  "leductho": dict(hair="swept", hair_col=(200, 196, 190), beard="none", robe=(95, 95, 100), tunic=True, skin=(222, 188, 150), nose=1.0, eye=(35, 28, 22), age=True, bg=(200, 55, 50)),
  "polpot": dict(hair="short", hair_col=(55, 52, 50), beard="none", robe=(30, 30, 34), tunic=True, skin=(205, 160, 120), nose=1.05, eye=(35, 28, 22), bg=(90, 30, 30)),
+ "brezhnev": dict(hair="swept", hair_col=(70, 66, 64), beard="none", robe=(40, 42, 50), lapels=(55, 58, 68), tie=(60, 40, 40), skin=(234, 196, 168), nose=1.3, eye=(60, 60, 60), age=True, bg=(190, 50, 50)),
+ "saddam": dict(hat="beret", hat_col=(30, 30, 32), hair="short", hair_col=(30, 28, 26), beard="mustache", beard_col=(30, 28, 26), robe=(95, 100, 70), tunic=True, skin=(205, 165, 130), nose=1.2, eye=(35, 28, 22), bg=(120, 110, 80)),
+ "gorbachev": dict(hair="bald", hair_col=(190, 186, 180), beard="none", mark=(170, 90, 100), robe=(45, 48, 58), lapels=(60, 64, 76), tie=(120, 40, 50), skin=(238, 200, 172), nose=1.15, eye=(90, 80, 70), bg=(190, 50, 50)),
+ "walesa": dict(hair="short", hair_col=(120, 95, 70), beard="walrus", beard_col=(120, 95, 70), robe=(70, 72, 80), lapels=(85, 88, 96), tie=(160, 40, 50), skin=(236, 196, 168), nose=1.2, eye=(80, 95, 110), bg=(200, 50, 60)),
+ "kohl": dict(hair="swept", hair_col=(90, 84, 80), beard="none", glasses=True, robe=(45, 45, 52), lapels=(60, 60, 70), tie=(70, 60, 50), skin=(236, 198, 170), nose=1.3, eye=(70, 80, 90), age=True, bg=(40, 40, 40)),
+ "bush": dict(hair="short", hair_col=(190, 185, 178), beard="none", robe=(42, 46, 60), lapels=(55, 60, 76), tie=(140, 40, 50), skin=(236, 200, 176), nose=1.2, eye=(80, 100, 120), age=True, bg=(60, 90, 160)),
+ "yeltsin": dict(hair="swept", hair_col=(225, 222, 216), beard="none", robe=(48, 50, 60), lapels=(62, 66, 78), tie=(50, 70, 140), skin=(236, 196, 170), nose=1.25, eye=(80, 95, 110), age=True, bg=(60, 90, 170)),
 }
 
 def get(who, size=210):

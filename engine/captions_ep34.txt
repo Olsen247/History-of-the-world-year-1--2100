@@ -1,0 +1,59 @@
+0.30 1.16 In|y 1991,|r
+1.19 2.94 the_biggest|y country|y
+2.97 5.45 on_Earth|g broke|r into_fifteen|c
+5.48 6.17 pieces.|r
+6.20 6.66 How?|y
+8.64 9.74 December|y 1979:|r
+9.77 11.47 Soviet|r tanks|y roll_into|y
+11.50 13.00 Afghanistan|c – a_war|y
+13.03 14.46 of_nearly|y ten_years|r
+14.49 15.06 begins.|y
+15.49 15.97 1980:|y
+16.00 17.85 Saddam|r Hussein|r invades|y
+17.88 19.45 Iran|c – eight_years|y
+19.48 21.26 of_trenches|y and_poison|g
+21.29 21.70 gas.|r
+22.13 22.67 1985:|y
+22.70 24.69 Gorbachev|r takes_power.|y
+24.72 26.39 Soon_come|y glasnost|g
+26.42 28.09 and|y perestroika|g –
+28.12 29.95 openness|c and_reform.|c
+30.38 31.36 April|y 1986:|r
+31.39 33.17 reactor|y four|y explodes|r
+33.20 34.33 at|y Chernobyl.|g
+34.36 35.92 Radioactive|r fallout|y
+35.95 37.22 reaches|y Norway.|c
+37.65 38.11 1989:|y
+38.14 39.74 Soviet|r troops|y leave|g
+39.77 40.73 Afghanistan,|c
+40.76 42.56 and_Poland's|y Solidarity|g
+42.59 44.75 wins|y partly_free|c elections.|y
+45.18 46.49 9_November|y 1989:|r
+46.52 48.33 the_Berlin|y Wall|g falls.|r
+48.36 50.23 Communist|r rule|y crumbles|y
+50.26 52.00 across|y Eastern_Europe.|c
+52.43 53.47 August|y 1990:|r
+53.50 55.12 Iraq|r seizes|y Kuwait.|c
+55.15 56.55 Two_months|y later,|y
+56.58 58.42 Germany|g is_one|y country|y
+58.45 58.99 again.|g
+59.42 59.86 1991:|y
+59.89 60.95 Desert|g Storm.|g
+60.98 62.57 Five_weeks|y of_stealth|c
+62.60 64.20 jets|y and_smart|y bombs|r
+64.23 65.62 – then_tanks|y free|g
+65.65 67.25 Kuwait|c in_100|r hours.|y
+67.68 68.73 August|y 1991:|r
+68.76 70.61 hardliners|r seize_power.|y
+70.64 72.19 Yeltsin|c climbs_onto|y
+72.22 73.64 a_tank|y – and_the|y
+73.67 75.59 coup|r collapses|g in_three|y
+75.62 76.09 days.|y
+76.52 77.88 Christmas_Day|y 1991:|r
+77.91 79.65 the_red|r flag|y comes_down.|y
+79.68 81.54 Fifteen|g countries|y take_the|y
+81.57 83.06 Soviet_Union's|c place.|y
+83.49 84.44 Next time:|y
+84.47 85.94 2026|r – the_world|c
+85.97 86.54 today.|y
+86.57 88.20 Follow the series!|y

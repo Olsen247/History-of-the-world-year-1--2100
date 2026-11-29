@@ -238,7 +238,20 @@ def _helicopter(size=62, col=(92, 104, 70)):
     for x in (.46, .78): d.line([(n * x, h * .74), (n * (x - .03), h * .92)], fill=(45, 45, 45, 255), width=S3 * 2)
     return _outl(im.resize((size, int(size * .55)), Image.LANCZOS))
 
-EXTRA = {"helicopter": (_helicopter, 62), "truck": (_truck, 40), "tank1916": (_tank1916, 58), "tank": (_tank, 56), "submarine": (_submarine, 70), "bomber": (_bomber, 66), "carrier": (_carrier, 92), "landing_craft": (_landing, 40)}
+def _stealth(size=60):
+    """F-117-style stealth jet seen from above, nose up: dark faceted arrowhead with a V-tail."""
+    n = size * S3; im = Image.new("RGBA", (n, n), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    c = (38, 40, 46, 255); hi = (70, 74, 84, 255); ol = (150, 155, 165, 255)
+    d.polygon([(n * .5, n * .04), (n * .96, n * .74), (n * .62, n * .70), (n * .5, n * .82), (n * .38, n * .70), (n * .04, n * .74)], fill=c, outline=ol)
+    d.polygon([(n * .5, n * .04), (n * .58, n * .5), (n * .5, n * .66), (n * .42, n * .5)], fill=hi)
+    d.polygon([(n * .44, n * .62), (n * .32, n * .92), (n * .40, n * .92), (n * .48, n * .70)], fill=c, outline=ol)
+    d.polygon([(n * .56, n * .62), (n * .68, n * .92), (n * .60, n * .92), (n * .52, n * .70)], fill=c, outline=ol)
+    im = im.resize((size, size), Image.LANCZOS)
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sh.putalpha(im.getchannel("A").point(lambda v: int(v * .45)))
+    out = Image.new("RGBA", (size + 14, size + 14), (0, 0, 0, 0)); out.alpha_composite(sh, (12, 12)); out.alpha_composite(im, (0, 0))
+    return out
+
+EXTRA = {"helicopter": (_helicopter, 62), "stealth": (_stealth, 56), "truck": (_truck, 40), "tank1916": (_tank1916, 58), "tank": (_tank, 56), "submarine": (_submarine, 70), "bomber": (_bomber, 66), "carrier": (_carrier, 92), "landing_craft": (_landing, 40)}
 
 def sprite(kind, size):
     k = (kind, size)
@@ -339,7 +352,7 @@ def draw_vehicle(fr, S, vw, t, ev, zscale):
             d.ellipse([px - r, py - r, px + r, py + r], fill=(245, 245, 245, int(150 * fade * (1 - j / 5))))
         fr.paste(lay.filter(ImageFilter.GaussianBlur(2)), (0, 0), lay.filter(ImageFilter.GaussianBlur(2)))
         if math.cos(ang) < 0: im = im.transpose(Image.FLIP_LEFT_RIGHT)
-    elif ev["kind"] in ("plane", "jet", "bomber"): im = rotate(im, -math.degrees(ang) - 90)
+    elif ev["kind"] in ("plane", "jet", "bomber", "stealth"): im = rotate(im, -math.degrees(ang) - 90)
     elif ev["kind"] in ("tank", "tank1916", "truck", "submarine", "carrier", "landing_craft"):
         if math.cos(ang) < 0: im = im.transpose(Image.FLIP_LEFT_RIGHT)
     elif ev["kind"] == "steamer":
