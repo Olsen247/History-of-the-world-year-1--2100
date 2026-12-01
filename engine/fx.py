@@ -223,7 +223,20 @@ def icon_radiation(size=140):   # radiation trefoil: nuclear accident (Chernobyl
     d.ellipse([cx - R * .17, cy - R * .17, cx + R * .17, cy + R * .17], fill=(30, 28, 24, 255))
     return _finish(im, size)
 
-ICONS = dict(snow=icon_snow, gold=icon_gold, scroll=icon_scroll, temple=icon_temple, wheel=icon_wheel, ship=icon_ship, camel=icon_camel,
+def icon_virus(size=140):   # coronavirus particle: pandemic (2020)
+    im, n = _canvas(size); d = ImageDraw.Draw(im)
+    cx, cy, R = n * .5, n * .5, n * .27
+    for k in range(12):
+        a = math.radians(k * 30 + 15); x0, y0 = cx + math.cos(a) * R, cy + math.sin(a) * R
+        x1, y1 = cx + math.cos(a) * R * 1.55, cy + math.sin(a) * R * 1.55
+        d.line([(x0, y0), (x1, y1)], fill=(200, 60, 60, 255), width=int(n * .045))
+        r = n * .055; d.ellipse([x1 - r, y1 - r, x1 + r, y1 + r], fill=(225, 70, 70, 255), outline=(120, 30, 30, 255), width=int(n * .012))
+    d.ellipse([cx - R, cy - R, cx + R, cy + R], fill=(205, 210, 215, 255), outline=(90, 95, 100, 255), width=int(n * .025))
+    for dx, dy in ((-.35, -.3), (.3, -.1), (-.1, .35), (.35, .35)):
+        r = n * .035; d.ellipse([cx + dx * R - r, cy + dy * R - r, cx + dx * R + r, cy + dy * R + r], fill=(220, 120, 60, 255))
+    return _finish(im, size)
+
+ICONS = dict(virus=icon_virus, snow=icon_snow, gold=icon_gold, scroll=icon_scroll, temple=icon_temple, wheel=icon_wheel, ship=icon_ship, camel=icon_camel,
              people=icon_people, nopeople=lambda size=130: icon_people(size, True), laurel=icon_laurel, swords=icon_swords,
              bird=icon_bird, pyramid=icon_pyramid, fire=icon_fire, rat=icon_rat, radiation=icon_radiation, spice=icon_spice)
 

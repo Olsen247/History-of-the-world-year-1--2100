@@ -273,3 +273,10 @@ Episode 33 of History of the World, from Year 1 to 2026.
 Episode 34 of History of the World, from Year 1 to 2026.
 #history #geography #coldwar #sovietunion #1991 #gulfwar #shorts
 *(Planlagt i Metricool 05.12.2026 kl. 10:00, YouTube + Instagram Reels)*
+
+## #35 – Year 2026
+**Tittel:** History of the World Ep 35
+**Beskrivelse:** Year 2026 – The world today. Since 1991 the world has gained almost three billion people: the European Union is born and Norway votes No for the second time, Nelson Mandela becomes president of South Africa, Hong Kong returns to China, the first piece of the International Space Station is launched, euro cash arrives and ten new nations join the EU, China passes Japan as the world's second-biggest economy, South Sudan becomes the newest country, a pandemic shuts down the world, we pass eight billion and India overtakes China, and Artemis II flies four astronauts around the Moon.
+Episode 35 of History of the World, from Year 1 to 2026.
+#history #geography #worldtoday #2026 #artemis2 #shorts
+*(Planlagt i Metricool 07.12.2026 kl. 10:00, YouTube + Instagram Reels)*

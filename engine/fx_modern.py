@@ -214,6 +214,18 @@ def _carrier(size=90):
     d.rectangle([n * .62, h * .02, n * .72, h * .3], fill=(90, 94, 100, 255))
     return im.resize((size, int(size * .26)), Image.LANCZOS)
 
+def _container(size=80):
+    """Container ship (2000s-2020s): long dark hull, stacks of coloured boxes, bridge at the stern (bow to the right)."""
+    n = size * S3; h = int(n * .3); im = Image.new("RGBA", (n, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(0, h * .55), (n * .9, h * .55), (n, h * .45), (n * .95, h * .95), (n * .04, h * .95)], fill=(40, 50, 70, 255), outline=(20, 25, 35, 255))
+    cols = [(200, 60, 50), (40, 110, 180), (230, 170, 50), (70, 150, 90), (150, 150, 155)]
+    for i in range(9):
+        for j in range(2):
+            x0 = n * (.2 + i * .075); y0 = h * (.33 - j * .16)
+            d.rectangle([x0, y0, x0 + n * .07, y0 + h * .2], fill=cols[(i * 2 + j * 3) % 5] + (255,), outline=(30, 30, 30, 255))
+    d.rectangle([n * .05, h * .05, n * .15, h * .55], fill=(235, 235, 230, 255), outline=(60, 60, 60, 255))
+    return _outl(im.resize((size, int(size * .3)), Image.LANCZOS))
+
 def _landing(size=40):
     n = size * S3; h = int(n * .5); im = Image.new("RGBA", (n, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.polygon([(0, h * .2), (n * .85, h * .2), (n, h * .5), (n * .85, h * .8), (0, h * .8)], fill=(95, 110, 95, 255), outline=(50, 60, 50, 255))
@@ -251,7 +263,7 @@ def _stealth(size=60):
     out = Image.new("RGBA", (size + 14, size + 14), (0, 0, 0, 0)); out.alpha_composite(sh, (12, 12)); out.alpha_composite(im, (0, 0))
     return out
 
-EXTRA = {"helicopter": (_helicopter, 62), "stealth": (_stealth, 56), "truck": (_truck, 40), "tank1916": (_tank1916, 58), "tank": (_tank, 56), "submarine": (_submarine, 70), "bomber": (_bomber, 66), "carrier": (_carrier, 92), "landing_craft": (_landing, 40)}
+EXTRA = {"container": (_container, 76), "helicopter": (_helicopter, 62), "stealth": (_stealth, 56), "truck": (_truck, 40), "tank1916": (_tank1916, 58), "tank": (_tank, 56), "submarine": (_submarine, 70), "bomber": (_bomber, 66), "carrier": (_carrier, 92), "landing_craft": (_landing, 40)}
 
 def sprite(kind, size):
     k = (kind, size)

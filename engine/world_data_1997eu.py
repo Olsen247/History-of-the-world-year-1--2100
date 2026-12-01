@@ -1,0 +1,7 @@
+"""Year 1995-2003: EU-15, Hong Kong back in China for Episode 35 – see ep35_world.py."""
+from ep20_geo import *
+import ep35_world as _W
+YEAR = 2010
+EXCLUSIVE = True
+EMPIRES, OVERLAY = _W.build("f")
+CULTURES = []

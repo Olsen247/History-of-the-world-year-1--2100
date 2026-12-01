@@ -698,6 +698,8 @@ P = {
  "walesa": dict(hair="short", hair_col=(120, 95, 70), beard="walrus", beard_col=(120, 95, 70), robe=(70, 72, 80), lapels=(85, 88, 96), tie=(160, 40, 50), skin=(236, 196, 168), nose=1.2, eye=(80, 95, 110), bg=(200, 50, 60)),
  "kohl": dict(hair="swept", hair_col=(90, 84, 80), beard="none", glasses=True, robe=(45, 45, 52), lapels=(60, 60, 70), tie=(70, 60, 50), skin=(236, 198, 170), nose=1.3, eye=(70, 80, 90), age=True, bg=(40, 40, 40)),
  "bush": dict(hair="short", hair_col=(190, 185, 178), beard="none", robe=(42, 46, 60), lapels=(55, 60, 76), tie=(140, 40, 50), skin=(236, 200, 176), nose=1.2, eye=(80, 100, 120), age=True, bg=(60, 90, 160)),
+ # Ep 35: Nelson Mandela - short grey hair, warm patterned "Madiba shirt" (buttoned, no collar), wide smile
+ "mandela": dict(hair="short", hair_col=(205, 202, 196), beard="none", robe=(175, 120, 55), tunic=True, skin=(120, 82, 58), nose=1.2, eye=(30, 22, 18), age=True, bg=(60, 140, 90)),
  "yeltsin": dict(hair="swept", hair_col=(225, 222, 216), beard="none", robe=(48, 50, 60), lapels=(62, 66, 78), tie=(50, 70, 140), skin=(236, 196, 170), nose=1.25, eye=(80, 95, 110), age=True, bg=(60, 90, 170)),
 }
 
